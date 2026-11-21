@@ -62,19 +62,6 @@ Whether it's completing a workout, learning something new, finishing a project, 
 - **Stay Motivated** - Use past achievements as inspiration
 - **Combat Negativity** - Focus on what's going right
 
-
-## 🧪 Testing and Sponsorship
-
-<p align="center">
-  <font size="5">This project is tested with BrowserStack. This project's testing is also sponsored by BrowserStack</font>
-  <br />
-  <br />
-  <a href="https://www.browserstack.com/">
-    <img alt="BrowserStack" src="images/BrowserStack.png" width="350" style="filter: brightness(0) invert(1);">
-  </a>
-  <br />
-  <br />
-
 ---
 
 ## 🤝 Contributing
