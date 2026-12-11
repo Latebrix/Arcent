@@ -4,6 +4,7 @@
     <string name="title_celebrate">Celebrate Every Win ✦</string>
     <!-- New primary action text -->
     <string name="action_sign_with_google">Sign With Google</string>
+    <string name="auth_google_unavailable">Unavailable</string>
     <!-- Local provider text updated to Room -->
     <string name="provider_sqlite_local">Locally with Room</string>
     <!-- Terms -->

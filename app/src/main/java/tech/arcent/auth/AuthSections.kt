@@ -18,6 +18,7 @@ import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -30,18 +31,47 @@ internal fun LandingSection(
 ) {
     Button(
         onClick = { onGoogle() },
+        enabled = false,
         shape = RoundedCornerShape(16.dp),
-        colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF799C92)),
+        border = BorderStroke(1.dp, Color(0xFF3A3A3C)),
+        colors =
+            ButtonDefaults.buttonColors(
+                containerColor = Color(0xFF799C92),
+                disabledContainerColor = Color(0xFF2C2C2E),
+                disabledContentColor = Color(0xFF8A8A8E),
+            ),
+        contentPadding = PaddingValues(horizontal = 16.dp),
         modifier = Modifier.fillMaxWidth().height(56.dp),
     ) {
         Icon(
             painter = painterResource(id = R.drawable.google),
             contentDescription = null,
-            tint = Color.White,
+            tint = Color(0xFF8A8A8E),
             modifier = Modifier.size(20.dp),
         )
-        Spacer(Modifier.width(12.dp))
-        Text(text = stringResource(R.string.action_sign_with_google), fontSize = 16.sp, color = Color.White)
+        Spacer(Modifier.width(10.dp))
+        Text(
+            text = stringResource(R.string.action_sign_with_google),
+            fontSize = 15.sp,
+            color = Color(0xFF8A8A8E),
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+            modifier = Modifier.weight(1f, fill = false),
+        )
+        Spacer(Modifier.width(10.dp))
+        Surface(
+            color = Color(0xFF3A3A3C),
+            shape = RoundedCornerShape(8.dp),
+        ) {
+            Text(
+                text = stringResource(R.string.auth_google_unavailable),
+                color = Color(0xFFB0B0B0),
+                fontSize = 11.sp,
+                fontWeight = FontWeight.Medium,
+                maxLines = 1,
+                modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp),
+            )
+        }
     }
     Spacer(Modifier.height(20.dp))
     /*
@@ -112,8 +142,8 @@ internal fun FooterText() {
                  * External pages wh/en clicked
                  */
                 when (ann.tag) {
-                    "terms" -> uriHandler.openUri("https://arcent.tech/terms")
-                    "privacy" -> uriHandler.openUri("https://arcent.tech/privacy")
+                    "terms" -> uriHandler.openUri("https://arcent-app-website.vercel.app/terms")
+                    "privacy" -> uriHandler.openUri("https://arcent-app-website.vercel.app/privacy")
                 }
             }
         }

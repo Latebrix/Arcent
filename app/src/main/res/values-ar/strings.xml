@@ -5,6 +5,7 @@
     <string name="title_celebrate">احتفل بكل إنجاز ✦</string>
     <!-- New primary action text -->
     <string name="action_sign_with_google">تسجيل باستخدام Google</string>
+    <string name="auth_google_unavailable">غير متاح</string>
     <!-- Local provider text updated to Room -->
     <string name="provider_sqlite_local">محليًا باستخدام Room</string>
     <!-- Terms -->
